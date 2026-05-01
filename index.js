@@ -3,12 +3,12 @@ const app = express();
 
 // Rota inicial
 app.get("/", function (req, res) {
-    res.send("<h1>Bem vindo ao meu site!</h1>");
+    res.send("<h1>Bem-vindo ao sistema da Ianda!</h1>");
 });
 
-// Rota de produtos
-app.get("/produtos", function (req, res) {
-    res.send("<h1>Lista de Produtos!</h1>");
+// Rota de itens
+app.get("/itens", function (req, res) {
+    res.send("<h1>Lista de itens!</h1>");
 });
 
 // Rota com parâmetro
